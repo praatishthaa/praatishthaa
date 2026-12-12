@@ -10,7 +10,7 @@
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=16&duration=2600&pause=900&color=E8175D&center=true&vCenter=true&width=640&lines=training+models+to+spot+the+suspicious+ones;yes%2C+the+bow+is+load-bearing;ships+code%2C+then+fixes+the+kerning" alt="rotating notes"/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=16&duration=2600&pause=900&color=E8175D&center=true&vCenter=true&width=640&lines=training+models+to+spot+the+suspicious+ones;pretty+designs+that+also+work;ships+code%2C+then+fixes+the+kerning" alt="rotating notes"/>
 
 </div>
 
@@ -141,13 +141,7 @@ Coral reef monitoring. Someone has to check on the reef.
 
 <div align="center"><img src="./divider.svg" width="100%" alt=""/></div>
 
-## 📈 proof of life
-
 <div align="center">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=praatishthaa&bg_color=17111A&color=FFF0F3&line=E8175D&point=D6FF5C&area=true&area_color=E8175D&radius=16&custom_title=commits%2C%20allegedly"/>
-
-<br><br>
 
 <a href="https://praatishthaa.vercel.app/"><img src="./footer.svg" width="100%" alt="You made it to the end. A black cat naps on a pink shelf."/></a>
 
