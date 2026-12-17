@@ -129,18 +129,6 @@ AI-based coral reef monitoring. Someone has to check on the reef.
 <td><a href="https://github.com/praatishthaa/Tic-Tac-2.0"><b>Tic-Tac-2.0</b></a><br><sub>tic-tac-toe against a house that cheats. 3×3, 4×4 and 5×5 modes, and seven ways it can rig the board (convert, erase, swap, freeze, double move, overrule, no draws). plain HTML, CSS and JS.</sub></td>
 </tr>
 <tr>
-<td width="48" align="center"><img src="./icons/catclock.svg" width="36" alt=""/></td>
-<td><a href="https://github.com/praatishthaa/CatClock"><b>CatClock</b></a><br><sub>tells time. judges you. built right after learning HTML, CSS and JS.</sub></td>
-</tr>
-<tr>
-<td width="48" align="center"><img src="./icons/cutesynotes.svg" width="36" alt=""/></td>
-<td><a href="https://github.com/praatishthaa/CutesyNotes"><b>CutesyNotes</b></a><br><sub>notes, but dressed up.</sub></td>
-</tr>
-<tr>
-<td width="48" align="center"><img src="./icons/cutecalc.svg" width="36" alt=""/></td>
-<td><a href="https://github.com/praatishthaa/CuteCalc"><b>CuteCalc</b></a><br><sub>maths with an outfit.</sub></td>
-</tr>
-<tr>
 <td width="48" align="center"><img src="./icons/savvyzi.svg" width="36" alt=""/></td>
 <td><a href="https://github.com/praatishthaa/SavvyZi"><b>SavvyZi</b></a><br><sub>design work for SavvyZi.</sub></td>
 </tr>
