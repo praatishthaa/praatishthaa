@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Praatishthaa Goyal: soft aesthetic, strict firewall. A black cat with a pink bow sits behind a laptop."/>
+<img src="./hero.svg" width="100%" alt="Praatishthaa: soft aesthetic, strict firewall. A pixel-art black cat with a pink bow sits behind a laptop."/>
 
 <br><br>
 
@@ -10,13 +10,13 @@
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=16&duration=2600&pause=900&color=E8175D&center=true&vCenter=true&width=640&lines=training+models+to+spot+the+suspicious+ones;pretty+designs+that+also+work;ships+code%2C+then+fixes+the+kerning" alt="rotating notes"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2600&pause=900&color=E8175D&center=true&vCenter=true&width=760&lines=training+models+to+spot+the+suspicious+ones;pretty+designs+that+also+work;ships+code%2C+then+fixes+the+kerning" alt="rotating notes"/>
 
 </div>
 
 <div align="center"><img src="./divider.svg" width="100%" alt=""/></div>
 
-## 🎀 ok so, hi
+## 🎮 player 1
 
 <table>
 <tr>
@@ -31,15 +31,17 @@ I've freelanced in design and front end, so "it works" is only half the job. It 
 </td>
 <td width="40%" valign="top">
 
-**the dossier**
+**character sheet**
 
 | | |
 |:--:|:--|
-| 🛡️ | building **Sentinel IPS** |
-| 🧠 | ML, from data to model |
-| 🧩 | MERN when it needs a face |
-| 🎨 | freelance designer |
-| 🐈‍⬛ | cat-positive codebase |
+| 🛡️ | class: **security + ML** |
+| 🧩 | sidekick: **MERN** |
+| 🎨 | side job: **freelance designer** |
+| 🎓 | level: **B.Tech CSE, IKGPTU (2023-27)** |
+| 📍 | spawn point: **Mohali, Punjab** |
+| ⚔️ | current quest: **Sentinel IPS** |
+| 🐈‍⬛ | companion: **a cat, obviously** |
 
 </td>
 </tr>
@@ -47,15 +49,15 @@ I've freelanced in design and front end, so "it works" is only half the job. It 
 
 <div align="center"><img src="./divider.svg" width="100%" alt=""/></div>
 
-## ✦ case files
+## 🗺️ main quests
 
 <table>
 <tr>
-<td width="260" valign="top" align="center"><img src="./sentinel.svg" width="240" alt="A cat in sunglasses guards a velvet rope and denies a shady packet"/></td>
+<td width="260" valign="top" align="center"><img src="./sentinel.svg" width="240" alt="A pixel cat-shaped shield guarding against a shady packet"/></td>
 <td valign="top">
 
 ### Sentinel IPS
-*the bouncer for your network*
+*the bouncer for your network* &nbsp;·&nbsp; `in progress` &nbsp;·&nbsp; [`animated slides`](https://github.com/praatishthaa/sentinel-ips-presentation1)
 
 Every packet thinks it's on the list. Sentinel checks.
 
@@ -63,7 +65,7 @@ Every packet thinks it's on the list. Sentinel checks.
 - **Random Forest** scoring each source in 2-second traffic windows
 - HTTPS admin panel, all built out as a GNS3 lab prototype
 
-<sub>`Python` `Suricata` `OpenFlow` `scikit-learn` `GNS3`</sub>
+<sub>`Python` `Flask` `Suricata` `OpenFlow` `scikit-learn` `GNS3`</sub>
 
 </td>
 </tr>
@@ -71,15 +73,20 @@ Every packet thinks it's on the list. Sentinel checks.
 
 <table>
 <tr>
-<td width="260" valign="top" align="center"><img src="./nourivo.svg" width="240" alt="A sneaker with a bow leaving sprouts behind"/></td>
+<td width="260" valign="top" align="center"><a href="https://github.com/praatishthaa/Nourivo"><img src="./nourivo.svg" width="240" alt="A pixel sneaker with a sprout growing out of it"/></a></td>
 <td valign="top">
 
-### Nourivo
-*fitness, but make it matter*
+### [Nourivo](https://github.com/praatishthaa/Nourivo)
+*steps to smiles* &nbsp;·&nbsp; [`live demo`](https://nourivo-praatishthaas-projects.vercel.app)
 
-A fitness-for-impact platform: your movement counts for more than a number on your wrist.
+Walk **10,000 steps**, trigger one **meal** for someone who needs it. No money involved, just movement.
 
-<sub>`fitness` `impact`</sub>
+- **Volunteer dashboard** with steps today, total steps, meals donated and badges
+- **NGO dashboard** showing meals received, nearby volunteers and last donation time
+- Milestone badges at **10, 30, 50, 75 and 100 meals**
+- Frontend prototype with mock logins for now, real auth is next
+
+<sub>`React` `Tailwind CSS` `Firebase` `Google Fit API`</sub>
 
 </td>
 </tr>
@@ -87,15 +94,18 @@ A fitness-for-impact platform: your movement counts for more than a number on yo
 
 <table>
 <tr>
-<td width="260" valign="top" align="center"><img src="./iso.svg" width="240" alt="A little underwater camera scanning a coral reef"/></td>
+<td width="260" valign="top" align="center"><img src="./iso.svg" width="240" alt="A pixel underwater camera scanning a coral reef"/></td>
 <td valign="top">
 
 ### ISO
 *Intelligent Systems for Oceans*
 
-Coral reef monitoring. Someone has to check on the reef.
+AI-based coral reef monitoring. Someone has to check on the reef.
 
-<sub>`ocean tech` `monitoring`</sub>
+- Image enhancement plus a classifier that tells **healthy** coral from **bleached**
+- Preprocessing, feature extraction, training and evaluation, end to end
+
+<sub>`Python` `OpenCV` `scikit-learn` `Pandas`</sub>
 
 </td>
 </tr>
@@ -103,28 +113,52 @@ Coral reef monitoring. Someone has to check on the reef.
 
 <div align="center"><img src="./divider.svg" width="100%" alt=""/></div>
 
-## 🧶 side quests
+## 🕹️ arcade
 
-| | project | the vibe |
-|:--:|:--|:--|
-| 🐈‍⬛ | [**CatClock**](https://github.com/praatishthaa/CatClock) | tells time. judges you. |
-| 🎀 | [**CutesyNotes**](https://github.com/praatishthaa/CutesyNotes) | notes, but dressed up |
-| 🧮 | [**CuteCalc**](https://github.com/praatishthaa/CuteCalc) | maths with an outfit |
-| 🎮 | [**Tic-Tac-2.0**](https://github.com/praatishthaa/Tic-Tac-2.0) | tic-tac-toe, the sequel |
+<table>
+<tr>
+<td width="48" align="center"><img src="./icons/wayfare.svg" width="36" alt=""/></td>
+<td><a href="https://github.com/praatishthaa/Electrothon-7.0-Wayfare"><b>WayFare</b></a> <sub>· Electrothon 7.0</sub><br><sub>an AI travel planner that builds day-by-day itineraries inside your budget, with weather, costs and an expense tracker. Flask, Gemini and OpenWeather.</sub></td>
+</tr>
+<tr>
+<td width="48" align="center"><img src="./icons/portfolio.svg" width="36" alt=""/></td>
+<td><a href="https://github.com/praatishthaa/portfolio"><b>portfolio</b></a> <sub>· <a href="https://praatishthaa.vercel.app/">live</a></sub><br><sub>hand-built in plain HTML, CSS and JS. a K-Means playground, a Sentinel traffic simulator, a working terminal, and a Konami code easter egg.</sub></td>
+</tr>
+<tr>
+<td width="48" align="center"><img src="./icons/tictactoe.svg" width="36" alt=""/></td>
+<td><a href="https://github.com/praatishthaa/Tic-Tac-2.0"><b>Tic-Tac-2.0</b></a><br><sub>tic-tac-toe against a house that cheats. 3×3, 4×4 and 5×5 modes, and seven ways it can rig the board (convert, erase, swap, freeze, double move, overrule, no draws). plain HTML, CSS and JS.</sub></td>
+</tr>
+<tr>
+<td width="48" align="center"><img src="./icons/catclock.svg" width="36" alt=""/></td>
+<td><a href="https://github.com/praatishthaa/CatClock"><b>CatClock</b></a><br><sub>tells time. judges you. built right after learning HTML, CSS and JS.</sub></td>
+</tr>
+<tr>
+<td width="48" align="center"><img src="./icons/cutesynotes.svg" width="36" alt=""/></td>
+<td><a href="https://github.com/praatishthaa/CutesyNotes"><b>CutesyNotes</b></a><br><sub>notes, but dressed up.</sub></td>
+</tr>
+<tr>
+<td width="48" align="center"><img src="./icons/cutecalc.svg" width="36" alt=""/></td>
+<td><a href="https://github.com/praatishthaa/CuteCalc"><b>CuteCalc</b></a><br><sub>maths with an outfit.</sub></td>
+</tr>
+<tr>
+<td width="48" align="center"><img src="./icons/savvyzi.svg" width="36" alt=""/></td>
+<td><a href="https://github.com/praatishthaa/SavvyZi"><b>SavvyZi</b></a><br><sub>design work for SavvyZi.</sub></td>
+</tr>
+</table>
 
 <div align="center"><img src="./divider.svg" width="100%" alt=""/></div>
 
-## 💼 receipts
+## 💼 xp earned
 
 | when | where | as |
 |:--:|:--|:--|
 | 2025 | **Micro IT** | AI/ML intern |
-| 2025 | **SkillCraft Technologies** | ML intern |
-| 2025 | **PG Tech Solutions** | full stack trainee |
+| 2025 | **SkillCraft Technologies** | ML intern, K-Means customer segmentation |
+| 2025 | **PG Tech Solutions** | full stack trainee, MERN apps |
 
 <div align="center"><img src="./divider.svg" width="100%" alt=""/></div>
 
-## 💄 the kit
+## 🎒 inventory
 
 <div align="center">
 
@@ -141,8 +175,22 @@ Coral reef monitoring. Someone has to check on the reef.
 
 <div align="center"><img src="./divider.svg" width="100%" alt=""/></div>
 
+## 📊 high score
+
 <div align="center">
 
-<a href="https://praatishthaa.vercel.app/"><img src="./footer.svg" width="100%" alt="You made it to the end. A black cat naps on a pink shelf."/></a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=praatishthaa&theme=radical" alt="GitHub profile details" width="48%"/> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=praatishthaa&theme=radical" alt="Repos per language" width="48%"/>
+
+</div>
+
+<div align="center"><img src="./divider.svg" width="100%" alt=""/></div>
+
+<div align="center">
+
+<a href="https://praatishthaa.vercel.app/"><img src="./footer.svg" width="100%" alt="Game saved. Thanks for visiting. A pixel black cat naps on a pink shelf."/></a>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=praatishthaa&style=flat-square&color=E8175D&label=visitors" alt="profile views"/>
 
 </div>
